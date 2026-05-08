@@ -1,0 +1,11 @@
+Bases de Données Relationnelles et NoSQL
+
+Une base de données est un ensemble organisé d'informations structurées stockées électroniquement. Les systèmes de gestion de bases de données (SGBD) permettent de créer, lire, mettre à jour et supprimer des données.
+
+SQL (Structured Query Language) est le langage standard pour interagir avec les bases de données relationnelles. Les opérations fondamentales incluent SELECT, INSERT, UPDATE et DELETE. Les jointures permettent de combiner des données provenant de plusieurs tables.
+
+Les bases de données NoSQL (Not Only SQL) offrent une alternative flexible aux bases de données relationnelles. MongoDB est une base de données orientée documents qui stocke les données en format JSON. Redis est une base de données clé-valeur utilisée pour le cache.
+
+Les transactions garantissent l'intégrité des données avec les propriétés ACID : Atomicité, Cohérence, Isolation et Durabilité. Les index améliorent les performances des requêtes en permettant un accès rapide aux données.
+
+PostgreSQL est un système de base de données relationnelle open source très puissant. MySQL est largement utilisé dans les applications web. Oracle Database est très utilisé dans les entreprises pour sa fiabilité et ses performances.

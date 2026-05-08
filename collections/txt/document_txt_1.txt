@@ -1,0 +1,11 @@
+Document Texte Numéro 1
+
+Ceci est le document texte numéro 1 de la collection de test pour le système de recherche d'information.
+
+Ce document traite de sujets variés liés à l'informatique, aux algorithmes et aux technologies modernes. Les systèmes de recherche d'information permettent de retrouver efficacement les documents pertinents dans une grande collection.
+
+L'indexation des documents est une étape cruciale dans tout système de recherche. Le calcul TF-IDF permet de pondérer l'importance des termes dans les documents. La fréquence des termes mesure combien de fois un terme apparaît dans un document.
+
+Les modèles de recherche booléens utilisent la logique booléenne pour retrouver les documents. Les opérateurs ET, OU et NON permettent de combiner les termes de la requête. Le modèle vectoriel mesure la similarité cosinus entre la requête et les documents.
+
+Document 1 - Informatique - Algorithmes - Recherche d'information - Indexation

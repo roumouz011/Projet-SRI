@@ -1,0 +1,11 @@
+Python - Langage de Programmation
+
+Python est un langage de programmation interprété, orienté objet et de haut niveau. Il a été créé par Guido van Rossum et publié en 1991. Python est reconnu pour sa syntaxe claire et lisible.
+
+Python est largement utilisé dans le développement web, l'analyse de données, l'intelligence artificielle et l'automatisation. Les bibliothèques comme numpy, pandas et scikit-learn font de Python le langage de référence pour la science des données.
+
+La programmation orientée objet en Python utilise des classes et des objets. Les fonctions lambda permettent de créer des fonctions anonymes. Les compréhensions de listes offrent une syntaxe concise pour créer des listes.
+
+Les décorateurs Python permettent de modifier le comportement des fonctions. Les générateurs permettent de créer des itérateurs paresseux. La gestion des exceptions avec try/except rend le code plus robuste.
+
+Flask et Django sont les frameworks web les plus populaires en Python. FastAPI est un framework moderne pour construire des APIs REST performantes. SQLAlchemy facilite l'interaction avec les bases de données relationnelles.

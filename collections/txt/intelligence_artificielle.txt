@@ -1,0 +1,11 @@
+Intelligence Artificielle et Machine Learning
+
+L'intelligence artificielle (IA) est un domaine de l'informatique qui vise à créer des machines capables de simuler l'intelligence humaine. Le machine learning et le deep learning sont des sous-domaines de l'IA.
+
+Les réseaux de neurones artificiels s'inspirent du cerveau humain. L'IA est utilisée dans de nombreux domaines : la santé, les transports, la finance, l'éducation et les loisirs.
+
+Le traitement du langage naturel (NLP) permet aux machines de comprendre et générer du texte humain. Les algorithmes d'apprentissage supervisé utilisent des données étiquetées pour entraîner des modèles prédictifs.
+
+L'apprentissage par renforcement permet à un agent d'apprendre en interagissant avec son environnement. Les réseaux convolutifs sont particulièrement efficaces pour la reconnaissance d'images.
+
+Les transformeurs ont révolutionné le traitement du langage naturel avec des modèles comme BERT et GPT. Ces architectures utilisent le mécanisme d'attention pour capturer les dépendances à longue portée dans les séquences.
